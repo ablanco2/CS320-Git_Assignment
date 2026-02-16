@@ -1,2 +1,2 @@
 # CS320-Git_Assignment
-Sample repository for my GitHub assignment
+Repository for git setup, Ayman Blanco
